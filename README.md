@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi 👋, I'm Rajesh
 
-<!--
-**A-Rajesh-Tech/A-Rajesh-Tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student  
+💻 Learning Python, AI & Web Development  
+🚀 Future Software Developer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+- Python 🐍
+- C Programming
+- HTML & CSS
+- Basics of AI & ML
+
+---
+
+## 🌱 Currently Learning
+- Data Structures & Algorithms
+- Machine Learning
+- Web Development
+
+---
+
+## 📊 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=A-Rajesh-Tech&show_icons=true&theme=tokyonight)
+
+---
+
+## 🔥 Goals
+- Build real-world projects
+- Crack placements in top companies
+- Become a full-stack developer
+
+---
+
+## 📫 Connect with me
+- LinkedIn (add soon)
